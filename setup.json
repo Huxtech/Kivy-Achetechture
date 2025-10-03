@@ -1,0 +1,13 @@
+{
+    "exclude_dirs":[
+        "env",
+        "venv"
+    ],
+    "exclude_files":[
+        ".gitignore"
+    ],
+    "ignore_pattern":[
+        ".gitignore"
+    ]
+
+}
